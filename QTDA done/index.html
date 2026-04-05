@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập — Hệ thống BCTT &amp; KLTN</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/login.css" />
+  </head>
+  <body>
+    <div class="login-page">
+      <aside class="login-brand" aria-label="Thông tin hệ thống">
+        <!-- Ảnh nền cổng trường: đặt file vào assets/gate.jpg (hoặc sửa đường dẫn) -->
+        <div
+          class="login-brand__bg"
+          style="background-image: url('assets/ute-campus.jpg')"
+        ></div>
+        <div class="login-brand__overlay"></div>
+        <div class="login-brand__inner">
+          <img
+            class="login-brand__logo"
+            src="assets/ute-logo.png"
+            alt="Logo HCMUTE"
+          />
+          <p class="login-brand__uni">HCMUTE</p>
+          <h1 class="login-brand__title">Hệ thống quản lý BCTT &amp; KLTN</h1>
+          <p class="login-brand__desc">
+            Nền tảng hỗ trợ sinh viên, giảng viên và bộ môn trong quá trình đăng
+            ký, theo dõi, chấm điểm và quản lý khóa luận tốt nghiệp.
+          </p>
+        </div>
+      </aside>
+
+      <main class="login-panel">
+        <div class="login-card">
+          <h1>Đăng nhập</h1>
+          <p class="subtitle">Vui lòng nhập tài khoản và mật khẩu để tiếp tục</p>
+          <form id="form-login" novalidate>
+            <div class="form-group">
+              <label for="email">Tài khoản</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="username"
+                placeholder="Nhập email đăng nhập"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="password">Mật khẩu</label>
+              <input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                placeholder="Nhập mật khẩu"
+                required
+              />
+            </div>
+            <button type="submit" class="btn-primary" id="btn-login">
+              Đăng nhập
+            </button>
+          </form>
+          <div id="login-error" class="login-error" role="alert"></div>
+          <p class="login-hint">
+          </p>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="js/pages/login-page.js"></script>
+  </body>
+</html>
